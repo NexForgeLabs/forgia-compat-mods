@@ -1,0 +1,11 @@
+build/
+out/
+*.jar
+!**/src/**/*.jar
+*.class
+__pycache__/
+*.py[cod]
+.gradle/
+.idea/
+.vscode/
+.DS_Store

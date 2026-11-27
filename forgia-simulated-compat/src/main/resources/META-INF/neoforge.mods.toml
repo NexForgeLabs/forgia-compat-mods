@@ -1,0 +1,29 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "LGPL-2.1-only"
+
+[[mods]]
+modId = "forgia_simulated_compat"
+version = "1.0.0"
+displayName = "Forgia Simulated Compat"
+description = '''
+Guards Simulated NameplateBlockEntity against null transferData targets and premature Sable
+nonexistent plot-holder block update exceptions during structure placement.
+'''
+
+[[mixins]]
+config = "forgia_simulated_compat.mixins.json"
+
+[[dependencies.forgia_simulated_compat]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.forgia_simulated_compat]]
+modId = "simulated"
+type = "required"
+versionRange = "[1.0,)"
+ordering = "AFTER"
+side = "BOTH"

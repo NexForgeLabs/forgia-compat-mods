@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "dev.forgia.compat.simulated.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "NameplateBlockEntityMixin",
+    "SubLevelSerializerMixin",
+    "RapierPhysicsPipelineMixin",
+    "Rapier3DMixin",
+    "SableWorkerGuardMixin",
+    "SwivelBearingBlockEntityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "dev.forgia.compat.createparallel.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "TorquePropagatorMixin",
+    "KineticNetworkMixin",
+    "GlobalLogisticsManagerMixin",
+    "RedstoneLinkNetworkHandlerMixin",
+    "CreateAdvancementMixin",
+    "BeltInventoryMixin",
+    "SmartBlockEntityAccessor",
+    "KineticBlockEntityAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
